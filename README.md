@@ -1,6 +1,7 @@
-# Antigravity Dockerized
+# Antigravity Dockerized for reverse engineering (rea)
 
-Run Google Antigravity IDE inside a Docker container on Linux.
+Run Google Antigravity IDE and [rea](https://github.com/morluto/rea) inside a Docker container on Linux.
+For a basic agy-ide without rea, look [here](https://github.com/polygonewall/agy-dockerized).
 
 ## Prerequisites
 
@@ -67,10 +68,14 @@ To update your Antigravity version you only need to download the tarball from th
 
 ## Included tools
 
-This is a basic build to let your Antigravity agents work in a secure environment. 
-You can install packages and skills in the container. 
-But more advanced tools (like rea) need a specific config. 
-This build only includes Google Chrome and basic needed packages. 
+This build allows you to run Antigravity IDE and reverse engineering tools in a docker container. It includes:
+- Antigravity IDE
+- Google Chrome
+- rea skills
+- Hopper 
+- Ghidra
+- JADX
+
 
 
 ## Security notes
